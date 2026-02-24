@@ -1,0 +1,1948 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burros y Tortillas Karla - Hermosillo, Sonora</title>
+    <link href="https://fonts.googleapis.com/css2?family=Taco+Modern:wght@400;700&family=Arial+Black:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Condensed:wght@400;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-primary: #FF6B35;
+            --color-secondary: #F7931E;
+            --color-accent: #FFD23F;
+            --color-green: #06A77D;
+            --color-dark: #2D1B14;
+            --color-bg: #FFF8F0;
+            --color-card: #FFFFFF;
+            --color-red: #D62828;
+            --color-sonora: #005C28;
+        }
+
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+            background-color: var(--color-bg);
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(255, 107, 53, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(6, 167, 125, 0.1) 0%, transparent 50%);
+            color: var(--color-dark);
+            line-height: 1.6;
+        }
+
+        /* Header con Logo */
+        header {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-red) 50%, var(--color-secondary) 100%);
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            border-bottom: 5px solid var(--color-accent);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(255,255,255,0.05) 10px,
+                rgba(255,255,255,0.05) 20px
+            );
+        }
+
+        .logo-container {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            width: 120px;
+            height: 120px;
+            object-fit: contain;
+            border-radius: 50%;
+            border: 4px solid var(--color-accent);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            background: white;
+        }
+
+        .header-text {
+            text-align: left;
+        }
+
+        header h1 {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 3.5rem;
+            letter-spacing: 3px;
+            text-shadow: 3px 3px 0px rgba(0,0,0,0.3);
+            margin: 0;
+            line-height: 1;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 0.5rem;
+            color: var(--color-accent);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .sonora-badge {
+            display: inline-block;
+            background: var(--color-sonora);
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+            font-weight: 700;
+            border: 2px solid var(--color-accent);
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--color-dark);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            border-bottom: 3px solid var(--color-accent);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            padding: 0.7rem 1.5rem;
+            border-radius: 30px;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid transparent;
+            background: rgba(255,255,255,0.1);
+        }
+
+        nav a:hover {
+            background: var(--color-primary);
+            border-color: var(--color-accent);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255,107,53,0.4);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Section Titles */
+        .section-title {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 3rem;
+            text-align: center;
+            margin: 3rem 0 2rem;
+            color: var(--color-red);
+            position: relative;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+        }
+
+        .section-title::after {
+            content: '🌮';
+            display: block;
+            font-size: 2rem;
+            margin-top: 0.5rem;
+        }
+
+        .section-title::before {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+            margin: 0 auto 1rem;
+            border-radius: 2px;
+        }
+
+        /* Team Section */
+        .team-section {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            margin-bottom: 4rem;
+            border: 4px solid var(--color-accent);
+            position: relative;
+        }
+
+        .team-section::before {
+            content: 'HERMOSILLO, SONORA';
+            position: absolute;
+            top: 20px;
+            right: -35px;
+            background: var(--color-red);
+            color: white;
+            padding: 0.5rem 3rem;
+            transform: rotate(45deg);
+            font-weight: 700;
+            font-size: 0.9rem;
+            z-index: 10;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .team-photo-container {
+            width: 100%;
+            height: 450px;
+            overflow: hidden;
+            position: relative;
+            background: linear-gradient(45deg, var(--color-dark), var(--color-primary));
+            border-bottom: 5px solid var(--color-accent);
+        }
+
+        .team-photo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .team-placeholder {
+            color: white;
+            font-size: 1.2rem;
+            text-align: center;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+        }
+
+        .team-info {
+            padding: 3rem;
+            text-align: center;
+            background: linear-gradient(180deg, white 0%, var(--color-bg) 100%);
+        }
+
+        .team-info h3 {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 2.5rem;
+            color: var(--color-red);
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+
+        .team-description {
+            font-size: 1.2rem;
+            color: #555;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        .team-contact {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+            padding: 1.5rem;
+            background: var(--color-dark);
+            border-radius: 15px;
+            color: white;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .contact-item span {
+            font-size: 1.5rem;
+        }
+
+        /* Hours Section */
+        .hours-section {
+            margin-top: 2rem;
+        }
+
+        .hours-title {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 1.8rem;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+        }
+
+        .hours-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 1rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .day-card {
+            background: linear-gradient(135deg, var(--color-green), #048A65);
+            color: white;
+            padding: 1.2rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(6,167,125,0.3);
+            border: 2px solid var(--color-accent);
+            transition: transform 0.3s;
+        }
+
+        .day-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .day-name {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .day-hours {
+            font-size: 0.95rem;
+            opacity: 0.95;
+        }
+
+        /* Menu Section */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .menu-item {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            transition: all 0.3s;
+            border: 3px solid transparent;
+            position: relative;
+        }
+
+        .menu-item:hover {
+            border-color: var(--color-primary);
+            transform: translateY(-10px) rotate(1deg);
+            box-shadow: 0 15px 40px rgba(255,107,53,0.2);
+        }
+
+        .menu-item::before {
+            content: '¡DELICIOSO!';
+            position: absolute;
+            top: 10px;
+            right: -30px;
+            background: var(--color-red);
+            color: white;
+            padding: 0.3rem 2rem;
+            transform: rotate(45deg);
+            font-size: 0.7rem;
+            font-weight: 700;
+            z-index: 5;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .menu-item:hover::before {
+            opacity: 1;
+        }
+
+        .menu-img-container {
+            width: 100%;
+            height: 220px;
+            overflow: hidden;
+            background: linear-gradient(45deg, var(--color-primary), var(--color-secondary));
+            position: relative;
+        }
+
+        .menu-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .menu-item:hover .menu-img {
+            transform: scale(1.1);
+        }
+
+        .menu-placeholder {
+            color: white;
+            font-size: 1rem;
+            text-align: center;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            font-weight: 700;
+        }
+
+        .menu-content {
+            padding: 1.8rem;
+            background: white;
+        }
+
+        .menu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.8rem;
+        }
+
+        .menu-title {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 1.6rem;
+            color: var(--color-dark);
+            letter-spacing: 1px;
+        }
+
+        .menu-price {
+            font-size: 1.8rem;
+            color: var(--color-red);
+            font-weight: 700;
+            text-shadow: 1px 1px 0px rgba(0,0,0,0.1);
+        }
+
+        .menu-desc {
+            color: #666;
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .add-btn {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-red));
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255,107,53,0.3);
+        }
+
+        .add-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255,107,53,0.4);
+        }
+
+        .add-btn.added {
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+        }
+
+        /* Cart Sidebar */
+        .cart-sidebar {
+            position: fixed;
+            right: -450px;
+            top: 0;
+            width: 450px;
+            height: 100vh;
+            background: white;
+            box-shadow: -5px 0 25px rgba(0,0,0,0.2);
+            transition: right 0.3s;
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 2rem;
+            border-left: 5px solid var(--color-primary);
+        }
+
+        .cart-sidebar.open {
+            right: 0;
+        }
+
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid var(--color-accent);
+        }
+
+        .cart-header h2 {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 2rem;
+            color: var(--color-red);
+            letter-spacing: 1px;
+        }
+
+        .close-cart {
+            background: var(--color-red);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .close-cart:hover {
+            transform: rotate(90deg);
+            background: var(--color-dark);
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem;
+            background: linear-gradient(135deg, #f8f8f8, white);
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            border: 2px solid #eee;
+            transition: all 0.3s;
+        }
+
+        .cart-item:hover {
+            border-color: var(--color-primary);
+            transform: translateX(-5px);
+        }
+
+        .cart-item-info h4 {
+            color: var(--color-dark);
+            margin-bottom: 0.3rem;
+            font-size: 1.1rem;
+        }
+
+        .cart-item-info p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .cart-item-price {
+            color: var(--color-red);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .remove-item {
+            background: #ff4444;
+            color: white;
+            border: none;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+        }
+
+        .remove-item:hover {
+            background: #cc0000;
+            transform: scale(1.1);
+        }
+
+        .cart-total {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 3px solid var(--color-primary);
+            text-align: right;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--color-dark);
+            font-family: 'Bebas Neue', cursive;
+            letter-spacing: 1px;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: linear-gradient(135deg, var(--color-green), #048A65);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(6,167,125,0.3);
+        }
+
+        .checkout-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(6,167,125,0.4);
+        }
+
+        .cart-toggle {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, var(--color-red), var(--color-primary));
+            color: white;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            font-size: 1.8rem;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+            z-index: 999;
+            transition: all 0.3s;
+            border: 3px solid var(--color-accent);
+        }
+
+        .cart-toggle:hover {
+            transform: scale(1.1) rotate(10deg);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: var(--color-accent);
+            color: var(--color-dark);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            border: 2px solid white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        /* Checkout Modal */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            max-width: 550px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            border: 5px solid var(--color-primary);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .modal h2 {
+            font-family: 'Bebas Neue', cursive;
+            font-size: 2.5rem;
+            color: var(--color-red);
+            margin-bottom: 1.5rem;
+            text-align: center;
+            letter-spacing: 2px;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            color: var(--color-dark);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+
+        .required::after {
+            content: ' *';
+            color: var(--color-red);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 3px rgba(255,107,53,0.1);
+        }
+
+        .form-group input:invalid:not(:placeholder-shown),
+        .form-group textarea:invalid:not(:placeholder-shown) {
+            border-color: var(--color-red);
+        }
+
+        .char-count {
+            text-align: right;
+            font-size: 0.8rem;
+            color: #999;
+            margin-top: 0.3rem;
+        }
+
+        .char-count.warning {
+            color: var(--color-red);
+            font-weight: bold;
+        }
+
+        .error-msg {
+            color: var(--color-red);
+            font-size: 0.85rem;
+            margin-top: 0.3rem;
+            display: none;
+        }
+
+        .error-msg.show {
+            display: block;
+        }
+
+        .delivery-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .option-card {
+            border: 3px solid #ddd;
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: white;
+        }
+
+        .option-card:hover {
+            border-color: var(--color-primary);
+            transform: translateY(-3px);
+        }
+
+        .option-card.selected {
+            border-color: var(--color-green);
+            background: linear-gradient(135deg, #e8f5e9, white);
+            box-shadow: 0 4px 15px rgba(6,167,125,0.2);
+        }
+
+        .option-card h3 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .option-card p {
+            font-weight: 700;
+            color: var(--color-dark);
+            margin-bottom: 0.3rem;
+        }
+
+        .option-card small {
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        .payment-methods {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .payment-method {
+            border: 3px solid #ddd;
+            border-radius: 12px;
+            padding: 1.2rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: white;
+        }
+
+        .payment-method:hover {
+            border-color: var(--color-primary);
+        }
+
+        .payment-method.selected {
+            border-color: var(--color-secondary);
+            background: linear-gradient(135deg, #fff3e0, white);
+            box-shadow: 0 4px 15px rgba(247,147,30,0.2);
+        }
+
+        .payment-method h3 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .payment-method p {
+            font-weight: 700;
+            color: var(--color-dark);
+            font-size: 0.9rem;
+        }
+
+        .submit-order {
+            width: 100%;
+            padding: 1.2rem;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-red));
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255,107,53,0.3);
+        }
+
+        .submit-order:hover:not(:disabled) {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255,107,53,0.4);
+        }
+
+        .submit-order:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--color-dark);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+        }
+
+        .close-modal:hover {
+            background: var(--color-red);
+            transform: rotate(90deg);
+        }
+
+        /* Confirmation */
+        .confirmation {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .confirmation.show {
+            display: block;
+        }
+
+        .checkmark {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            color: white;
+            font-size: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            box-shadow: 0 10px 30px rgba(76,175,80,0.3);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .confirmation h2 {
+            color: var(--color-green) !important;
+            font-size: 2rem !important;
+        }
+
+        .confirmation p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        #confirmationDetails {
+            background: var(--color-bg);
+            padding: 1.5rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--color-green);
+            font-weight: 700;
+            color: var(--color-dark);
+        }
+
+        /* Contact Section */
+        #contacto {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, var(--color-dark), #1a0f0a);
+            border-radius: 20px;
+            margin-top: 3rem;
+            color: white;
+            border: 5px solid var(--color-accent);
+            position: relative;
+            overflow: hidden;
+        }
+
+        #contacto::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(255,255,255,0.03) 10px,
+                rgba(255,255,255,0.03) 20px
+            );
+        }
+
+        #contacto .section-title {
+            color: var(--color-accent);
+        }
+
+        #contacto .section-title::after {
+            content: '📍';
+        }
+
+        .contact-info-big {
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-info-big p {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-info-big .label {
+            color: var(--color-accent);
+            font-weight: 700;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+            
+            .logo {
+                width: 80px;
+                height: 80px;
+            }
+            
+            .header-text {
+                text-align: center;
+            }
+            
+            .team-photo-container {
+                height: 250px;
+            }
+            
+            .team-section::before {
+                display: none;
+            }
+            
+            .cart-sidebar {
+                width: 100%;
+                right: -100%;
+            }
+            
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .delivery-options,
+            .payment-methods {
+                grid-template-columns: 1fr;
+            }
+            
+            .team-contact {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .hours-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .menu-item, .team-section {
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        /* Loading spinner */
+        .spinner {
+            display: none;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .submit-order.loading .spinner {
+            display: inline-block;
+        }
+        /* Contact Section con Foto del Local */
+#contacto {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, #2D1B14, #1a0f0a);
+    border-radius: 20px;
+    margin-top: 3rem;
+    color: white;
+    border: 5px solid #FFD23F;
+    position: relative;
+    overflow: hidden;
+}
+
+#contacto::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 10px,
+        rgba(255,255,255,0.03) 10px,
+        rgba(255,255,255,0.03) 20px
+    );
+}
+
+#contacto .section-title {
+    color: #FFD23F;
+}
+
+#contacto .section-title::before {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, #FF6B35, #F7931E);
+    margin: 0 auto 1rem;
+    border-radius: 2px;
+}
+
+#contacto .section-title::after {
+    content: '📍';
+    display: block;
+    font-size: 2rem;
+    margin-top: 0.5rem;
+}
+
+.local-photo-container {
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    margin: 2rem auto;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 5px solid #FFD23F;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    position: relative;
+    z-index: 1;
+}
+
+.local-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.local-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, #FF6B35, #F7931E);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.contact-info-big {
+    position: relative;
+    z-index: 1;
+}
+
+.contact-info-big p {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.contact-info-big .label {
+    color: #FFD23F;
+    font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .local-photo-container {
+        height: 250px;
+    }
+    
+    .contact-info-big p {
+        font-size: 1.1rem;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <!-- REEMPLAZA ESTA IMAGEN: Logo de Burros y Tortillas Karla -->
+            <img src="logo.jpg" alt="Burros y Tortillas Karla Logo" class="logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="logo-placeholder" style="display: none; width: 120px; height: 120px; background: white; border-radius: 50%; border: 4px solid var(--color-accent); align-items: center; justify-content: center; font-size: 0.8rem; color: var(--color-dark); text-align: center; padding: 1rem;">
+                LOGO<br>logo.jpg
+            </div>
+            <div class="header-text">
+                <h1>BURROS Y TORTILLAS</h1>
+                <p>KARLA</p>
+                <span class="sonora-badge">🌵 HERMOSILLO, SONORA 🌵</span>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#equipo">Nosotros</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#contacto">Ubicación</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Team Section - Single Photo -->
+        <section id="equipo">
+            <h2 class="section-title">Nuestro Equipo</h2>
+            <div class="team-section">
+                <div class="team-photo-container">
+                    <!-- REEMPLAZA ESTA IMAGEN: foto horizontal de todo el personal -->
+                    <img src="equipo.jpg" alt="Nuestro equipo de trabajo" class="team-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="team-placeholder" style="display: none;">
+                        <p style="font-size: 3rem; margin-bottom: 1rem;">👥</p>
+                        <p>FOTO DEL EQUIPO</p>
+                        <p style="font-size: 0.9rem; margin-top: 0.5rem;">Archivo: equipo.jpg</p>
+                    </div>
+                </div>
+                <div class="team-info">
+                    <h3>La Familia Detrás del Sabor</h3>
+                    <p class="team-description">
+                        Somos un equipo apasionado dedicado a preservar la tradición de las tortillas sobaqueras 
+                        en Hermosillo, Sonora. Con años de experiencia y recetas transmitidas de generación en generación, 
+                        cada miembro de nuestro equipo pone su corazón en cada tortilla y cada burro que sale de nuestra cocina. 
+                        ¡Auténtico sabor sonorense garantizado!
+                    </p>
+                    
+                    <div class="team-contact">
+                        <div class="contact-item">
+                            <span>📍</span>
+                            <span>Av Enrique Quijada 503, Choyal, 83136 Hermosillo, Son.</span>
+                        </div>
+                        <div class="contact-item">
+                            <span>📞</span>
+                            <span>662 402 7659</span>
+                        </div>
+                    </div>
+
+                    <div class="hours-section">
+                        <h4 class="hours-title">🕒 Horario de Atención</h4>
+                        <div class="hours-grid">
+                            <div class="day-card">
+                                <div class="day-name">Lunes</div>
+                                <div class="day-hours">8:00 a.m. - 4:00 p.m.</div>
+                            </div>
+                            <div class="day-card">
+                                <div class="day-name">Martes</div>
+                                <div class="day-hours">8:00 a.m. - 4:00 p.m.</div>
+                            </div>
+                            <div class="day-card">
+                                <div class="day-name">Miércoles</div>
+                                <div class="day-hours">8:00 a.m. - 4:00 p.m.</div>
+                            </div>
+                            <div class="day-card">
+                                <div class="day-name">Jueves</div>
+                                <div class="day-hours">8:00 a.m. - 4:00 p.m.</div>
+                            </div>
+                            <div class="day-card">
+                                <div class="day-name">Viernes</div>
+                                <div class="day-hours">8:00 a.m. - 4:00 p.m.</div>
+                            </div>
+                            <div class="day-card">
+                                <div class="day-name">Sábado</div>
+                                <div class="day-hours">8:00 a.m. - 4:00 p.m.</div>
+                            </div>
+                            <div class="day-card">
+                                <div class="day-name">Domingo</div>
+                                <div class="day-hours">8:00 a.m. - 4:00 p.m.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu">
+            <h2 class="section-title">Nuestro Menú</h2>
+            <div class="menu-grid">
+                <div class="menu-item" data-id="1" data-name="1/2 Docena Tortillas Sobaqueras" data-price="35">
+                    <div class="menu-img-container">
+                        <!-- REEMPLAZA ESTA IMAGEN -->
+                        <img src="tortillas-media-docena.jpg" alt="1/2 Docena Tortillas" class="menu-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="menu-placeholder" style="display: none;">
+                            <p style="font-size: 3rem;">🌯</p>
+                            <p>1/2 DOCENA</p>
+                            <p style="font-size: 0.8rem;">tortillas-media-docena.jpg</p>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">1/2 Docena Tortillas</h3>
+                            <span class="menu-price">$35</span>
+                        </div>
+                        <p class="menu-desc">6 tortillas sobaqueras recién hechas, grandes y delgadas, perfectas para acompañar cualquier guiso.</p>
+                        <button class="add-btn" onclick="addToCart(1, '1/2 Docena Tortillas Sobaqueras', 35)">Agregar al Pedido</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-id="2" data-name="1 Docena Tortillas Sobaqueras" data-price="65">
+                    <div class="menu-img-container">
+                        <!-- REEMPLAZA ESTA IMAGEN -->
+                        <img src="tortillas-docena.jpg" alt="1 Docena Tortillas" class="menu-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="menu-placeholder" style="display: none;">
+                            <p style="font-size: 3rem;">🌯</p>
+                            <p>1 DOCENA</p>
+                            <p style="font-size: 0.8rem;">tortillas-docena.jpg</p>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">1 Docena Tortillas</h3>
+                            <span class="menu-price">$65</span>
+                        </div>
+                        <p class="menu-desc">12 tortillas sobaqueras tradicionales, elaboradas a mano con masa de harina de trigo.</p>
+                        <button class="add-btn" onclick="addToCart(2, '1 Docena Tortillas Sobaqueras', 65)">Agregar al Pedido</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-id="3" data-name="Burro de Asada" data-price="85">
+                    <div class="menu-img-container">
+                        <!-- REEMPLAZA ESTA IMAGEN -->
+                        <img src="burro-asada.jpg" alt="Burro de Asada" class="menu-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="menu-placeholder" style="display: none;">
+                            <p style="font-size: 3rem;">🌯</p>
+                            <p>BURRO ASADA</p>
+                            <p style="font-size: 0.8rem;">burro-asada.jpg</p>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Burro de Asada</h3>
+                            <span class="menu-price">$85</span>
+                        </div>
+                        <p class="menu-desc">Carne asada a la parrilla con cebolla, cilantro, salsa y guacamole envuelto en tortilla sobaquera.</p>
+                        <button class="add-btn" onclick="addToCart(3, 'Burro de Asada', 85)">Agregar al Pedido</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-id="4" data-name="Burro de Carne con Chile" data-price="80">
+                    <div class="menu-img-container">
+                        <!-- REEMPLAZA ESTA IMAGEN -->
+                        <img src="burro-chile.jpg" alt="Burro de Carne con Chile" class="menu-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="menu-placeholder" style="display: none;">
+                            <p style="font-size: 3rem;">🌶️</p>
+                            <p>BURRO CHILE</p>
+                            <p style="font-size: 0.8rem;">burro-chile.jpg</p>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Burro de Carne con Chile</h3>
+                            <span class="menu-price">$80</span>
+                        </div>
+                        <p class="menu-desc">Jugosa carne de res en salsa de chile colorado, acompañada de frijoles y queso.</p>
+                        <button class="add-btn" onclick="addToCart(4, 'Burro de Carne con Chile', 80)">Agregar al Pedido</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-id="5" data-name="Burro de Machaca" data-price="90">
+                    <div class="menu-img-container">
+                        <!-- REEMPLAZA ESTA IMAGEN -->
+                        <img src="burro-machaca.jpg" alt="Burro de Machaca" class="menu-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="menu-placeholder" style="display: none;">
+                            <p style="font-size: 3rem;">🥩</p>
+                            <p>BURRO MACHACA</p>
+                            <p style="font-size: 0.8rem;">burro-machaca.jpg</p>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Burro de Machaca</h3>
+                            <span class="menu-price">$90</span>
+                        </div>
+                        <p class="menu-desc">Auténtica machaca de res seca y deshebrada, revuelta con huevo, cebolla y chile verde.</p>
+                        <button class="add-btn" onclick="addToCart(5, 'Burro de Machaca', 90)">Agregar al Pedido</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-id="6" data-name="Burro de Chilorio" data-price="85">
+                    <div class="menu-img-container">
+                        <!-- REEMPLAZA ESTA IMAGEN -->
+                        <img src="burro-chilorio.jpg" alt="Burro de Chilorio" class="menu-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="menu-placeholder" style="display: none;">
+                            <p style="font-size: 3rem;">🐷</p>
+                            <p>BURRO CHILORIO</p>
+                            <p style="font-size: 0.8rem;">burro-chilorio.jpg</p>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Burro de Chilorio</h3>
+                            <span class="menu-price">$85</span>
+                        </div>
+                        <p class="menu-desc">Chilorio estilo Sinaloa: carne de cerdo deshebrada en salsa de chile pasilla y especias.</p>
+                        <button class="add-btn" onclick="addToCart(6, 'Burro de Chilorio', 85)">Agregar al Pedido</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-id="7" data-name="Caramelos" data-price="25">
+                    <div class="menu-img-container">
+                        <!-- REEMPLAZA ESTA IMAGEN -->
+                        <img src="caramelos.jpg" alt="Caramelos" class="menu-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="menu-placeholder" style="display: none;">
+                            <p style="font-size: 3rem;">🍬</p>
+                            <p>CARAMELOS</p>
+                            <p style="font-size: 0.8rem;">caramelos.jpg</p>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Caramelos</h3>
+                            <span class="menu-price">$25</span>
+                        </div>
+                        <p class="menu-desc">Tortilla sobaquera con queso derretido y mantequilla, dorada a la perfección. ¡Un clásico dulce!</p>
+                        <button class="add-btn" onclick="addToCart(7, 'Caramelos', 25)">Agregar al Pedido</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-id="8" data-name="Orden de Carne" data-price="120">
+                    <div class="menu-img-container">
+                        <!-- REEMPLAZA ESTA IMAGEN -->
+                        <img src="orden-carne.jpg" alt="Orden de Carne" class="menu-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="menu-placeholder" style="display: none;">
+                            <p style="font-size: 3rem;">🥓</p>
+                            <p>ORDEN CARNE</p>
+                            <p style="font-size: 0.8rem;">orden-carne.jpg</p>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Orden de Carne (500g)</h3>
+                            <span class="menu-price">$120</span>
+                        </div>
+                        <p class="menu-desc">Media kilo de carne asada o al pastor para compartir. Incluye salsa, guacamole y tortillas.</p>
+                        <button class="add-btn" onclick="addToCart(8, 'Orden de Carne', 120)">Agregar al Pedido</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-id="9" data-name="Bebidas" data-price="25">
+                    <div class="menu-img-container">
+                        <!-- REEMPLAZA ESTA IMAGEN -->
+                        <img src="bebidas.jpg" alt="Bebidas" class="menu-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="menu-placeholder" style="display: none;">
+                            <p style="font-size: 3rem;">🥤</p>
+                            <p>BEBIDAS</p>
+                            <p style="font-size: 0.8rem;">bebidas.jpg</p>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Bebidas</h3>
+                            <span class="menu-price">$25</span>
+                        </div>
+                        <p class="menu-desc">Agua fresca del día (jamaica, horchata, limón), refrescos o agua embotellada.</p>
+                        <button class="add-btn" onclick="addToCart(9, 'Bebidas', 25)">Agregar al Pedido</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+   <!-- Contact Section con Foto del Local -->
+        <section id="contacto">
+            <h2 class="section-title">Visítanos en Hermosillo</h2>
+            
+            <div class="local-photo-container">
+                <img src="local.jpg" alt="Nuestro Local" class="local-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="local-placeholder" style="display: none;">
+                    <p style="font-size: 5rem; margin-bottom: 1rem;">🏪</p>
+                    <p>FOTO DEL LOCAL</p>
+                    <p style="font-size: 1rem; margin-top: 1rem;">local.jpg</p>
+                </div>
+            </div>
+            
+            <div class="contact-info-big">
+                <p><span class="label">📍 Dirección:</span> Av Enrique Quijada 503, Choyal, 83136 Hermosillo, Son.</p>
+                <p><span class="label">📞 Teléfono:</span> 662 402 7659</p>
+                <p><span class="label">🕒 Horario:</span> Todos los días de 8:00 a.m. a 4:00 p.m.</p>
+                <p style="margin-top: 1.5rem; font-size: 1.2rem; color: var(--color-accent);">¡Te esperamos con el auténtico sabor sonorense! 🌵</p>
+            </div>
+        </section>
+    </div>
+
+
+    <!-- Cart Toggle Button -->
+    <button class="cart-toggle" onclick="toggleCart()">
+        🛒
+        <span class="cart-count" id="cartCount" style="display: none;">0</span>
+    </button>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Tu Pedido</h2>
+            <button class="close-cart" onclick="toggleCart()">✕</button>
+        </div>
+        <div id="cartItems">
+            <p style="text-align: center; color: #999; padding: 2rem;">Tu carrito está vacío</p>
+        </div>
+        <div class="cart-total" id="cartTotal" style="display: none;">
+            Total: $<span id="totalAmount">0</span>
+        </div>
+        <button class="checkout-btn" id="checkoutBtn" style="display: none;" onclick="openCheckout()">Proceder al Pago</button>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal">
+            <button class="close-modal" onclick="closeCheckout()">✕</button>
+            
+            <div id="checkoutForm">
+                <h2>Finalizar Pedido</h2>
+                
+                <div class="form-group">
+                    <label>Tipo de Entrega *</label>
+                    <div class="delivery-options">
+                        <div class="option-card" onclick="selectDelivery('pickup')" id="pickupOption">
+                            <h3>🏪</h3>
+                            <p>Recoger en Tienda</p>
+                            <small>Av Enrique Quijada 503</small>
+                        </div>
+                        <div class="option-card" onclick="selectDelivery('delivery')" id="deliveryOption">
+                            <h3>🛵</h3>
+                            <p>A Domicilio</p>
+                            <small>+ $30 envío</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group" id="addressGroup" style="display: none;">
+                    <label class="required">Dirección de Entrega</label>
+                    <textarea id="addressInput" rows="3" placeholder="Calle, número, colonia, código postal..." minlength="10" maxlength="200" oninput="validateAddress()"></textarea>
+                    <div class="char-count" id="addressCount">0 / 200 caracteres (mínimo 10)</div>
+                    <div class="error-msg" id="addressError">La dirección debe tener al menos 10 caracteres</div>
+                </div>
+
+                <div class="form-group">
+                    <label>Método de Pago *</label>
+                    <div class="payment-methods">
+                        <div class="payment-method" onclick="selectPayment('card')" id="cardOption">
+                            <h3>💳</h3>
+                            <p>Tarjeta Débito/Crédito</p>
+                        </div>
+                        <div class="payment-method" onclick="selectPayment('apple')" id="appleOption">
+                            <h3>🍎</h3>
+                            <p>Apple Pay</p>
+                        </div>
+                        <div class="payment-method" onclick="selectPayment('google')" id="googleOption">
+                            <h3>📱</h3>
+                            <p>Google Pay</p>
+                        </div>
+                        <div class="payment-method" onclick="selectPayment('cash')" id="cashOption">
+                            <h3>💵</h3>
+                            <p>Efectivo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group" id="paymentTiming" style="display: none;">
+                    <label>¿Cuándo deseas pagar? *</label>
+                    <select id="paymentTimingSelect" onchange="handlePaymentTiming()">
+                        <option value="">Selecciona...</option>
+                        <option value="now">Pagar ahora en línea</option>
+                        <option value="later">Pagar al recoger en tienda</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="required">Nombre Completo</label>
+                    <input type="text" id="nameInput" placeholder="Tu nombre completo" minlength="3" maxlength="50" oninput="validateName()">
+                    <div class="char-count" id="nameCount">0 / 50 caracteres (mínimo 3)</div>
+                    <div class="error-msg" id="nameError">El nombre debe tener al menos 3 caracteres</div>
+                </div>
+
+                <div class="form-group">
+                    <label class="required">Teléfono</label>
+                    <input type="tel" id="phoneInput" placeholder="662 402 7659" pattern="[0-9\s]{10,15}" maxlength="15" oninput="validatePhone()">
+                    <div class="char-count" id="phoneCount">0 / 15 dígitos (mínimo 10)</div>
+                    <div class="error-msg" id="phoneError">Ingresa un número de teléfono válido (10-15 dígitos)</div>
+                </div>
+
+                <div class="form-group">
+                    <label>Notas Especiales</label>
+                    <textarea id="notesInput" rows="2" placeholder="Sin cebolla, salsa aparte, etc." maxlength="100" oninput="validateNotes()"></textarea>
+                    <div class="char-count" id="notesCount">0 / 100 caracteres</div>
+                </div>
+
+                <div style="background: var(--color-bg); padding: 1.5rem; border-radius: 15px; margin-bottom: 1rem; border: 2px solid var(--color-accent);">
+                    <h4 style="color: var(--color-red); margin-bottom: 0.8rem; font-family: 'Bebas Neue', cursive; font-size: 1.3rem; letter-spacing: 1px;">Resumen del Pedido:</h4>
+                    <div id="orderSummary" style="margin-bottom: 0.8rem;"></div>
+                    <div style="border-top: 2px solid var(--color-primary); margin-top: 0.8rem; padding-top: 0.8rem; font-weight: 700; font-size: 1.3rem; color: var(--color-dark); font-family: 'Bebas Neue', cursive; letter-spacing: 1px;">
+                        Total: $<span id="finalTotal">0</span>
+                    </div>
+                </div>
+
+                <button class="submit-order" id="submitBtn" onclick="submitOrder()">
+                    Confirmar Pedido
+                    <span class="spinner"></span>
+                </button>
+            </div>
+
+            <div class="confirmation" id="confirmation">
+                <div class="checkmark">✓</div>
+                <h2>¡Pedido Confirmado!</h2>
+                <p>Tu pedido ha sido recibido y está siendo preparado.</p>
+                <p id="confirmationDetails"></p>
+                <button class="submit-order" onclick="closeCheckout(); location.reload();" style="margin-top: 1rem; background: linear-gradient(135deg, var(--color-green), #048A65);">Hacer Otro Pedido</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let cart = [];
+        let deliveryType = '';
+        let paymentMethod = '';
+        let paymentTiming = '';
+
+        function addToCart(id, name, price) {
+            const existingItem = cart.find(item => item.id === id);
+            
+            if (existingItem) {
+                existingItem.quantity++;
+            } else {
+                cart.push({ id, name, price, quantity: 1 });
+            }
+            
+            updateCart();
+            
+            const btn = event.target;
+            btn.textContent = '✓ Agregado';
+            btn.classList.add('added');
+            setTimeout(() => {
+                btn.textContent = 'Agregar al Pedido';
+                btn.classList.remove('added');
+            }, 1000);
+        }
+
+        function removeFromCart(id) {
+            cart = cart.filter(item => item.id !== id);
+            updateCart();
+        }
+
+        function updateCart() {
+            const cartItems = document.getElementById('cartItems');
+            const cartCount = document.getElementById('cartCount');
+            const cartTotal = document.getElementById('cartTotal');
+            const checkoutBtn = document.getElementById('checkoutBtn');
+            const totalAmount = document.getElementById('totalAmount');
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p style="text-align: center; color: #999; padding: 2rem;">Tu carrito está vacío</p>';
+                cartCount.style.display = 'none';
+                cartTotal.style.display = 'none';
+                checkoutBtn.style.display = 'none';
+                return;
+            }
+            
+            let html = '';
+            let total = 0;
+            let count = 0;
+            
+            cart.forEach(item => {
+                const subtotal = item.price * item.quantity;
+                total += subtotal;
+                count += item.quantity;
+                
+                html += `
+                    <div class="cart-item">
+                        <div class="cart-item-info">
+                            <h4>${item.name}</h4>
+                            <p>Cantidad: ${item.quantity}</p>
+                            <p class="cart-item-price">$${subtotal}</p>
+                        </div>
+                        <button class="remove-item" onclick="removeFromCart(${item.id})">×</button>
+                    </div>
+                `;
+            });
+            
+            cartItems.innerHTML = html;
+            cartCount.textContent = count;
+            cartCount.style.display = 'flex';
+            totalAmount.textContent = total;
+            cartTotal.style.display = 'block';
+            checkoutBtn.style.display = 'block';
+        }
+
+        function toggleCart() {
+            document.getElementById('cartSidebar').classList.toggle('open');
+        }
+
+        function openCheckout() {
+            document.getElementById('checkoutModal').classList.add('active');
+            updateOrderSummary();
+            validateForm();
+        }
+
+        function closeCheckout() {
+            document.getElementById('checkoutModal').classList.remove('active');
+            document.getElementById('checkoutForm').style.display = 'block';
+            document.getElementById('confirmation').classList.remove('show');
+            deliveryType = '';
+            paymentMethod = '';
+            paymentTiming = '';
+            
+            // Reset selections
+            document.querySelectorAll('.option-card, .payment-method').forEach(el => {
+                el.classList.remove('selected');
+            });
+            
+            // Reset form
+            document.getElementById('addressGroup').style.display = 'none';
+            document.getElementById('paymentTiming').style.display = 'none';
+            document.getElementById('addressInput').value = '';
+            document.getElementById('nameInput').value = '';
+            document.getElementById('phoneInput').value = '';
+            document.getElementById('notesInput').value = '';
+            document.getElementById('paymentTimingSelect').value = '';
+            
+            updateCharCounts();
+        }
+
+        function selectDelivery(type) {
+            deliveryType = type;
+            document.querySelectorAll('.option-card').forEach(el => el.classList.remove('selected'));
+            document.getElementById(type + 'Option').classList.add('selected');
+            
+            const addressGroup = document.getElementById('addressGroup');
+            const paymentTiming = document.getElementById('paymentTiming');
+            
+            if (type === 'delivery') {
+                addressGroup.style.display = 'block';
+                paymentTiming.style.display = 'none';
+                // Reset payment if it was cash for pickup
+                if (paymentMethod === 'cash') {
+                    paymentMethod = '';
+                    document.querySelectorAll('.payment-method').forEach(el => el.classList.remove('selected'));
+                }
+            } else {
+                addressGroup.style.display = 'none';
+                paymentTiming.style.display = 'block';
+            }
+            updateOrderSummary();
+            validateForm();
+        }
+
+        function selectPayment(method) {
+            paymentMethod = method;
+            document.querySelectorAll('.payment-method').forEach(el => el.classList.remove('selected'));
+            document.getElementById(method + 'Option').classList.add('selected');
+            
+            const paymentTiming = document.getElementById('paymentTiming');
+            
+            if (deliveryType === 'pickup') {
+                if (method === 'cash') {
+                    paymentTiming.style.display = 'none';
+                    paymentTiming = '';
+                    document.getElementById('paymentTimingSelect').value = '';
+                } else {
+                    paymentTiming.style.display = 'block';
+                }
+            }
+            validateForm();
+        }
+
+        function handlePaymentTiming() {
+            paymentTiming = document.getElementById('paymentTimingSelect').value;
+            validateForm();
+        }
+
+        // Validation functions
+        function validateName() {
+            const input = document.getElementById('nameInput');
+            const count = document.getElementById('nameCount');
+            const error = document.getElementById('nameError');
+            const length = input.value.length;
+            
+            count.textContent = `${length} / 50 caracteres (mínimo 3)`;
+            
+            if (length < 3 && length > 0) {
+                count.classList.add('warning');
+                error.classList.add('show');
+                return false;
+            } else {
+                count.classList.remove('warning');
+                error.classList.remove('show');
+                return length >= 3;
+            }
+        }
+
+        function validatePhone() {
+            const input = document.getElementById('phoneInput');
+            const count = document.getElementById('phoneCount');
+            const error = document.getElementById('phoneError');
+            const cleaned = input.value.replace(/\s/g, '');
+            const length = cleaned.length;
+            
+            count.textContent = `${length} / 15 dígitos (mínimo 10)`;
+            
+            if ((length < 10 || length > 15) && length > 0) {
+                count.classList.add('warning');
+                error.classList.add('show');
+                return false;
+            } else {
+                count.classList.remove('warning');
+                error.classList.remove('show');
+                return length >= 10 && length <= 15;
+            }
+        }
+
+        function validateAddress() {
+            if (deliveryType !== 'delivery') return true;
+            
+            const input = document.getElementById('addressInput');
+            const count = document.getElementById('addressCount');
+            const error = document.getElementById('addressError');
+            const length = input.value.length;
+            
+            count.textContent = `${length} / 200 caracteres (mínimo 10)`;
+            
+            if (length < 10 && length > 0) {
+                count.classList.add('warning');
+                error.classList.add('show');
+                return false;
+            } else {
+                count.classList.remove('warning');
+                error.classList.remove('show');
+                return length >= 10;
+            }
+        }
+
+        function validateNotes() {
+            const input = document.getElementById('notesInput');
+            const count = document.getElementById('notesCount');
+            const length = input.value.length;
+            
+            count.textContent = `${length} / 100 caracteres`;
+        }
+
+        function updateCharCounts() {
+            validateName();
+            validatePhone();
+            validateAddress();
+            validateNotes();
+        }
+
+        function validateForm() {
+            const nameValid = validateName();
+            const phoneValid = validatePhone();
+            const addressValid = deliveryType === 'pickup' ? true : validateAddress();
+            
+            const hasDelivery = deliveryType !== '';
+            const hasPayment = paymentMethod !== '';
+            const hasTiming = deliveryType === 'pickup' && paymentMethod !== 'cash' ? paymentTiming !== '' : true;
+            
+            const isValid = nameValid && phoneValid && addressValid && hasDelivery && hasPayment && hasTiming;
+            
+            document.getElementById('submitBtn').disabled = !isValid;
+            
+            return isValid;
+        }
+
+        // Add input listeners
+        document.getElementById('nameInput').addEventListener('input', validateForm);
+        document.getElementById('phoneInput').addEventListener('input', validateForm);
+        document.getElementById('addressInput').addEventListener('input', validateForm);
+
+        function updateOrderSummary() {
+            let total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            let html = '';
+            
+            cart.forEach(item => {
+                html += `<p style="margin-bottom: 0.3rem;">${item.name} x${item.quantity} - $${item.price * item.quantity}</p>`;
+            });
+            
+            if (deliveryType === 'delivery') {
+                total += 30;
+                html += `<p style="color: var(--color-primary); font-weight: 700; margin-top: 0.5rem;">Envío a domicilio - $30</p>`;
+            }
+            
+            document.getElementById('orderSummary').innerHTML = html;
+            document.getElementById('finalTotal').textContent = total;
+        }
+
+        function submitOrder() {
+            if (!validateForm()) {
+                alert('Por favor completa todos los campos requeridos correctamente');
+                return;
+            }
+
+            const btn = document.getElementById('submitBtn');
+            btn.classList.add('loading');
+            btn.disabled = true;
+
+            // Simulate processing
+            setTimeout(() => {
+                let details = '';
+                if (deliveryType === 'pickup') {
+                    if (paymentMethod === 'cash' || paymentTiming === 'later') {
+                        details = 'Recoge tu pedido en Av Enrique Quijada 503. Pago al recoger: Efectivo. ¡Gracias!';
+                    } else {
+                        details = 'Pago en línea confirmado. Recoge tu pedido en Av Enrique Quijada 503. ¡Gracias!';
+                    }
+                } else {
+                    const paymentText = paymentMethod === 'cash' ? 'Pago en efectivo al recibir' : 'Pago en línea confirmado';
+                    details = `Envío a domicilio. ${paymentText}. Tiempo estimado: 45 minutos. ¡Gracias!`;
+                }
+                
+                document.getElementById('confirmationDetails').textContent = details;
+                document.getElementById('checkoutForm').style.display = 'none';
+                document.getElementById('confirmation').classList.add('show');
+                
+                cart = [];
+                updateCart();
+                btn.classList.remove('loading');
+            }, 1500);
+        }
+
+        document.getElementById('checkoutModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeCheckout();
+            }
+        });
+
+        // Initialize
+        updateCharCounts();
+        document.getElementById('submitBtn').disabled = true;
+    </script>
+</body>
+</html>
